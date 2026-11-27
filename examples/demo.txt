@@ -1,0 +1,20 @@
+# 프로젝트 폴더에서 python main.py --batch examples/demo.txt
+init "Alice Example"
+commit "Initial commit"
+branch feature
+switch feature
+commit "Add login feature"
+switch main
+commit "Add payment feature"
+log
+path 00000002 00000003
+search "LOGIN"
+search --author="Alice Example"
+merge feature
+ancestors 00000004
+path 00000001 00000004
+log --sort-by=date
+log --sort-by=author
+diff examples/before.txt examples/after.txt
+benchmark 100 500 1000 2000
+quit

@@ -1,0 +1,9 @@
+size,algorithm,repeat,median_ms,seed
+100,merge_sort,5,0.126632,20261025
+100,insertion_sort,5,0.240894,20261025
+500,merge_sort,5,0.858618,20261025
+500,insertion_sort,5,4.459851,20261025
+1000,merge_sort,5,1.270119,20261025
+1000,insertion_sort,5,18.755038,20261025
+2000,merge_sort,5,2.807354,20261025
+2000,insertion_sort,5,78.185265,20261025
